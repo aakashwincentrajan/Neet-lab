@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET Lab</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0d1117;
+  color: #e6edf3;
+}
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+header p {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+section {
+  padding: 60px 10%;
+  border-bottom: 1px solid #222;
+}
+h2 {
+  color: #58a6ff;
+  margin-bottom: 20px;
+}
+.card {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #0d1117;
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #58a6ff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover {
+  background: #1f6feb;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #0d1117;
+  color: #fff;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>NEET Lab</h1>
+  <p>From Zero to Selection. Built for serious aspirants.</p>
+  <button onclick="scrollToSection('schedule')">Start Now</button>
+</header>
+
+<section id="schedule">
+  <h2>📅 Daily Schedule</h2>
+  <div class="card">Biology — NCERT + 100 MCQs</div>
+  <div class="card">Chemistry — Physical / Organic / Inorganic Rotation</div>
+  <div class="card">Physics — Concepts + PYQs</div>
+</section>
+
+<section>
+  <h2>📘 Weekly Tracker</h2>
+  <div class="card">Week 1 — Cell Biology, Motion, Mole Concept</div>
+  <div class="card">Week 2 — Genetics, Thermodynamics, Electrostatics</div>
+  <div class="card">Week 3 — Human Physiology, Organic Rxns, Current Electricity</div>
+</section>
+
+<section>
+  <h2>🔥 Motivation</h2>
+  <div class="card">"Your comfort zone is lying to you."</div>
+  <div class="card">"Selection is boring repetition done brutally well."</div>
+  <div class="card">"Outwork your past. Outlearn your peers."</div>
+</section>
+
+<section>
+  <h2>📚 Resources</h2>
+  <div class="card"><a href="#" style="color:#58a6ff;">NCERT Biology PDFs</a></div>
+  <div class="card"><a href="#" style="color:#58a6ff;">Physics PYQs</a></div>
+  <div class="card"><a href="#" style="color:#58a6ff;">Chemistry Formula Sheet</a></div>
+</section>
+
+<section>
+  <h2>📩 Join the Lab</h2>
+  <div class="card">
+    <input placeholder="Your Name">
+    <input placeholder="Your Email">
+    <textarea rows="4" placeholder="Why are you preparing for NEET?"></textarea>
+    <br><br>
+    <button>Submit</button>
+  </div>
+</section>
+
+<footer>
+  © 2025 NEET Lab — Discipline > Motivation.
+</footer>
+
+<script>
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
